@@ -1,0 +1,10 @@
+# Binary releases and local-only files
+*.apk
+*.aab
+*.keystore
+*.jks
+*.p12
+*.pfx
+.env
+.env.*
+.DS_Store

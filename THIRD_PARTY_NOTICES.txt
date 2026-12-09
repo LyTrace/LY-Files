@@ -1,0 +1,124 @@
+LY Files — third-party software and model notices
+
+This application includes third-party software, font files, and offline OCR
+models. Their original license texts and notices are supplied with the
+application and are available without a network connection. The component
+index is third-party-components.json. Each component retains its own license;
+this notice does not replace or amend those licenses.
+
+Search, PDF extraction, and fonts
+-------------------------------
+MiniSearch 7.2.0, Copyright 2022 Luca Ongaro, is distributed under the MIT
+License. The bundled UMD file and its license match the npm release exactly.
+
+The PDF.js legacy modules are from pdfjs-dist 6.5.438, build 0a4153349.
+Copyright 2024 Mozilla Foundation. PDF.js is distributed under Apache 2.0.
+The two bundled modules match the published legacy/build modules exactly.
+They contain additional third-party code; the PDF.js root license alone is
+not the complete set of notices for these bundles:
+
+* core-js 3.51.0, Copyright (c) 2013-2025 Denis Pushkarev (zloirock.ru),
+  2025-2026 CoreJS Company (core-js.io), under the MIT License.
+* The JavaScript Brotli decoder, Copyright 2017 Google Inc. All Rights Reserved,
+  under the MIT License. The upstream Brotli license and preserved decoder
+  source notice are supplied separately.
+* OpenJPEG, qcms, and JBIG2 decoder glue included in the PDF.js worker.
+  The corresponding Mozilla, OpenJPEG, qcms, PDFium, and Emscripten notices
+  are retained in web/. This describes the bundled JavaScript glue; it does
+  not claim that the optional standalone WASM modules, CMaps, standard fonts,
+  ICC profiles, QuickJS, or Node canvas packages from the npm distribution
+  are included in this application.
+
+The bundled Noto Sans fonts report version 2.015 and are distributed under
+the SIL Open Font License 1.1. Copyright 2022 The Noto Project Authors
+(https://github.com/notofonts/latin-greek-cyrillic). The OFL applies to the
+font software, not to unrelated application code or documents created with it.
+
+OCR integration and models
+--------------------------
+The ncnn-based OCR integration derives from Tenshi18/DroidOCR revision
+3e29dfcb183345a8761bb97be67c35dec077e66c, distributed under Apache 2.0.
+The retained ppocrv5 source files carry the original notice:
+Copyright (C) 2025 THL A29 Limited, a Tencent company. All rights reserved.
+Those source files are licensed under BSD-3-Clause, as stated in their headers.
+The original header and full applicable license are supplied in ocr/ncnn/.
+
+LY Files has changed native integration and scheduling, including bounded
+workers, CPU/Vulkan dispatch, cancellation/error handling, OCR output handling,
+and fallback behavior. LY Files is not an unmodified build of DroidOCR or of
+nihui/ncnn-android-ppocrv5. Original copyright and license notices remain.
+
+The five model/dictionary files are unchanged copies of the converted artifacts
+in that pinned DroidOCR revision. DroidOCR identifies their upstream models as
+PaddlePaddle/PP-OCRv5_mobile_det and PaddlePaddle/eslav_PP-OCRv5_mobile_rec.
+Both official PaddlePaddle model cards declare Apache-2.0. The pinned card
+revisions, converted artifact hashes, and source locations are recorded in
+ocr/ncnn/MODEL_PROVENANCE.json. These records establish the distribution chain;
+they are not a claim that LY Files trained the models or independently recreated
+the conversion from the original training checkpoint.
+
+ncnn 20250916 is distributed under BSD-3-Clause, together with the included
+third-party notices in ncnn-LICENSE and preserved source notices. The ncnn
+Vulkan build statically uses glslang revision
+8cd77a808d0bffa442ae9462d5e3a8141892ba5a. Its full license and source notices
+are supplied separately. The generated parser's GPL text is accompanied by
+the Bison 2.2 exception allowing a larger work containing the parser skeleton
+to be distributed under terms of the distributor's choice, subject to that
+exception's terms. The complete exception is retained; the GPL text alone
+must not be read as the license for the whole application. Optional glslang
+test tools and external SPIRV-Tools are not declared as application components.
+
+OpenCV-mobile 4.12.0 (v34) core/imgproc is linked into the OCR library. Its
+Apache 2.0 license and the supplied Berkeley SoftFloat and chi_table notices
+are retained. No claim is made that every optional OpenCV module is included.
+
+The application also includes Tesseract4Android 4.9.0, Tesseract 5.5.1,
+Leptonica 1.85.0, libjpeg 9f, libpng 1.6.48, and the eng/rus language files
+from tessdata_fast 4.1.0. Their full license material is in ocr/.
+
+This software is based in part on the work of the Independent JPEG Group.
+
+Android/JVM runtime
+-------------------
+The exact resolved release runtime coordinates and artifact SHA-256 hashes
+are recorded in third-party-components.json. AndroidX components are licensed
+under Apache 2.0. Their identical embedded Apache text is retained verbatim in
+runtime/AndroidX-LICENSE.txt; additional components without an embedded copy
+are tied to their published Maven license declarations in the review evidence.
+AndroidX native graphics-path is included in this inventory.
+
+Kotlin JVM standard library 2.4.10 is Apache-2.0 with bundled portions carrying
+their own notices: GWT-derived collections, Guava-derived unsigned arithmetic,
+Boost-derived math functions, and ThreeTenBP-derived time code. The additional
+Apache, Boost Software License 1.0, and BSD-3-Clause material is retained in
+runtime/, along with the upstream Kotlin copyright notice. Compiler-only,
+Native/JS/Wasm-only, and test-only third parties from the Kotlin repository
+are not declared as JVM runtime components.
+
+The upstream Apache NOTICE files for kotlinx.coroutines 1.9.0 and
+kotlinx.serialization 1.7.3 are retained. Guava ListenableFuture 1.0,
+JetBrains annotations 23.0.0, and JSpecify 1.0.0 have separate entries.
+
+Native runtime
+--------------
+The custom native libraries use Android NDK 28.2.13676358. libc++_shared.so
+is bundled, and the OCR build uses statically linked OpenMP (-static-openmp).
+LLVM's Apache 2.0 license with LLVM exceptions, legacy runtime license text,
+and supplementary notices are retained in ndk/. The libc++, libc++abi,
+compiler-rt, OpenMP, and general LLVM license documents match complete blocks
+inside the installed NDK NOTICE.toolchain. A libunwind license from LLVM
+19.1.0 is also supplied as a supplementary upstream runtime notice; it is
+not asserted to be a separate verbatim block of that NDK aggregate.
+
+ndk/NOTICE.txt and ndk/NOTICE.toolchain.txt are unmodified, complete notice
+files from that installed NDK. They cover a broader distribution, including
+host tools and platform material that is not shipped inside this APK. Their
+inclusion preserves the upstream notice set; it does not mean that LY Files
+contains every NDK program or is licensed under every license in those files.
+
+Trademark and attribution
+-------------------------
+Third-party project names identify the software used. They do not imply
+endorsement by the authors, PaddlePaddle, Tencent, Google, Mozilla, JetBrains,
+the Independent JPEG Group, or any other upstream organization. All original
+license conditions and warranty disclaimers are supplied with the components.
