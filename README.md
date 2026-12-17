@@ -1,21 +1,23 @@
 # LY Files
 
-**Локальный файловый менеджер для Android 13 и новее.** Ищите файлы не только по имени, но и по содержимому PDF, распознанному тексту изображений, тегам и описаниям. Всё работает на устройстве, без аккаунта и облачного хранилища.
+**Локальный файловый менеджер для Android 13 и новее.** Ищите файлы по имени, тегам, описанию, тексту в PDF и на изображениях. Поиск и распознавание работают на устройстве, без аккаунта и облака.
 
-[![Скачать APK](https://img.shields.io/badge/Скачать_APK-RC52-2D6A4F?style=for-the-badge)](https://github.com/LyTrace/LY-Files/releases/download/v1.0.0-rc.52-full/LY-Files-1.0.0-rc.52-full-universal.apk)
+[![Скачать APK · LY Files RC.55 · 81 МБ](download.svg)](https://github.com/LyTrace/LY-Files/releases/download/v1.0.0-rc.55-full/LY-Files-1.0.0-rc.55-full-universal.apk)
 
-[Все выпуски](https://github.com/LyTrace/LY-Files/releases) · [Как установить](INSTALL.md) · [Что нового](CHANGELOG.md)
+**1.0.0-rc.55** · Полная версия · Предварительный выпуск · [Как установить](INSTALL.md) · [Все выпуски](https://github.com/LyTrace/LY-Files/releases)
 
-**Версия:** 1.0.0-rc.52 · **Android:** 13+ · **Размер:** 81 МБ
+## Что нового в RC.55
 
-Это предварительный выпуск полной версии приложения. Установка выбранных APK через системный установщик Android доступна.
+По нажатию на карандаш редактор «Теги и описание» открывается одним движением. Пока вы печатаете, подсказки меняются в одной строке, а поле ввода и кнопка «Сохранить» остаются на месте.
+
+[Посмотреть, как добавить тег · видео, 10 с](https://github.com/LyTrace/LY-Files/releases/download/v1.0.0-rc.55-full/tag-editor-demo.mp4) · [Все изменения](CHANGELOG.md)
 
 ## Интерфейс
 
 <p>
-  <img src="screenshots/ly-files-home.png" width="31%" alt="Главная страница">
-  <img src="screenshots/ly-files-files.png" width="31%" alt="Список файлов">
-  <img src="screenshots/ly-files-apk-details.png" width="31%" alt="Сведения об APK">
+  <img src="screenshots/ly-files-home.png" width="31%" alt="Главная страница с недавними файлами">
+  <img src="screenshots/ly-files-files.png" width="31%" alt="Папки и фильтры в памяти телефона">
+  <img src="screenshots/ly-files-tags.png" width="31%" alt="Ввод тега с подсказками над клавиатурой">
 </p>
 
 ## Возможности
@@ -37,6 +39,6 @@
 
 ## Приватность и лицензии
 
-[Политика конфиденциальности](https://lytrace.github.io/ly-files-privacy/) · [Сторонние компоненты](THIRD_PARTY_NOTICES.txt) · [Полный комплект лицензий](https://github.com/LyTrace/LY-Files/releases/download/v1.0.0-rc.52-full/third-party-licenses.zip)
+[Политика конфиденциальности](https://lytrace.github.io/ly-files-privacy/) · [Сторонние компоненты](THIRD_PARTY_NOTICES.txt) · [Полный комплект лицензий](https://github.com/LyTrace/LY-Files/releases/download/v1.0.0-rc.55-full/third-party-licenses.zip)
 
 Здесь публикуются готовые версии приложения, инструкции и обновления. Сторонние компоненты распространяются на условиях их собственных лицензий.
