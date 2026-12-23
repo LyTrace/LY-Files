@@ -76,6 +76,11 @@ The application also includes Tesseract4Android 4.9.0, Tesseract 5.5.1,
 Leptonica 1.85.0, libjpeg 9f, libpng 1.6.48, and the eng/rus language files
 from tessdata_fast 4.1.0. Their full license material is in ocr/.
 
+The Tesseract binary is a modified local variant, LY iterfix1: Tesseract 5.5.1
+with upstream backports 4599, 4601 and 4632. The Java wrapper remains 4.9.0.
+The exact modification scope and upstream references are recorded in
+ocr/LY-TESSERACT-MODIFICATIONS.txt. Original licenses remain intact.
+
 This software is based in part on the work of the Independent JPEG Group.
 
 Android/JVM runtime
